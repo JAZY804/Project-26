@@ -1,0 +1,44 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes In JAVASCRIPT</title>
+</head>
+<body>
+    <p id="details"></p>
+    <p id="greetings"></p>
+    <script>
+
+class student{
+    constructor(name){
+        this.studentname= name;
+
+    }
+
+    static hello(){
+        return "hello";
+    }
+    present(){
+        return 'My name is ' + this.studentname;
+    }
+}
+
+class Grade extends Student{
+    constructor(name,grade){
+        super(name);
+        this.studentGrade= grade;
+    }
+    show() {
+        return this.present() + ', from ' + this.studentGrade;
+    }
+}
+
+let mystudent= new Grade("Tina", "grade 6");
+document.getElementById("details").innerHTML=myStudent.show();
+
+document.getElementById("greetings").innerHTML= student.hello();
+
+    </script>
+    
+</body>
+</html>
